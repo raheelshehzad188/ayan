@@ -1,0 +1,11 @@
+/vendor/
+/node_modules/
+/public/images/
+/public/gallery/
+/Site/
+/crm/
+/storage/logs/*
+/storage/framework/*
+/public/theme1.zip
+/public/theme2.zip
+/public/public.zip
